@@ -1,0 +1,85 @@
+/* Base Styles */
+body {
+    background:url(top-view-geometric-forms-with-copy-space_23-2148830233.avif);
+
+  font-family: "sofia", sans-serif;
+  background: rgb(80, 79, 79);
+  color: #ffffff;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background-color: rgba(255, 255, 255, 0.149);
+  padding: 100px 200px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(30, 91, 25, 0.15);
+  text-align: center;
+  width: 90%;
+  max-width: 300px;
+}
+
+h1 {
+  font-size: px;
+  margin-bottom: 20px;
+}
+
+p, label {
+  font-size: 25px;
+  margin-bottom: 20px;
+  display: block;
+}
+
+input {
+  padding: 10px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 15px 35px;
+  background: #13172d;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #45a049;
+  transform: scale(1.05);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 600px) {
+  .container {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  p, label {
+    font-size: 1rem;
+  }
+
+  input {
+    font-size: 0.95rem;
+  }
+
+  button {
+    font-size: 0.95rem;
+    padding: 10px 20px;
+  }
+}
